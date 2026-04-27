@@ -15,12 +15,73 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: #ffffff;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: #fff;
+  color:#000;
   font-family: Arial, Helvetica, sans-serif;
+}
+.swiper-button-prev, .swiper-button-next {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(6px);
+  width: 60px;
+  height: 60px;
+}
+.swiper-button-prev .swiper-navigation-icon, .swiper-button-next .swiper-navigation-icon {
+  color: #fff;
+  width: 20px;
+  height: 20px;
+}
+
+
+/* Arrows base */
+.swiper-button-prev,
+.swiper-button-next {
+  width: 80px;
+  height: 80px;
+  border-radius: 9999px;
+  background: white; /* change to transparent if needed */
+  color: red;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Arrow icon size */
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Hover effect */
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  background: red;
+  color: white;
+}
+.swiper-button-prev,
+.swiper-button-next {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(6px);
+  width: 40px;
+  height: 40px;
+}
+/* Dot size */
+
+.swiper-pagination .swiper-pagination-bullet {
+  width: 20px;
+  height: 20px;
+  background: white;
+  opacity: 0.7;
+}
+
+/* Active dot */
+.swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  background: red;
+   width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  opacity: 1;
 }
